@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:37:13.903Z",
+  "generatedAt": "2026-12-04T08:28:55.770Z",
   "source": {
     "name": "Hugging Face Hub public models API",
     "url": "https://huggingface.co/models?pipeline_tag=text-generation&sort=trending",
@@ -34,10 +34,10 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "parameters": 1105550933760,
       "parameterBillions": 1105.55,
-      "trendingScore": 1510,
-      "downloads": 3035,
-      "likes": 1765,
-      "lastModified": "2026-12-02T17:52:52.000Z",
+      "trendingScore": 1751,
+      "downloads": 10312,
+      "likes": 2092,
+      "lastModified": "2026-12-04T03:30:35.000Z",
       "planningGiB": {
         "int4": 617.77,
         "int8": 1235.55,
@@ -52,9 +52,9 @@
       "url": "https://huggingface.co/google/cellgemma-e4b",
       "parameters": 7730531370,
       "parameterBillions": 7.73,
-      "trendingScore": 280,
-      "downloads": 1544,
-      "likes": 342,
+      "trendingScore": 334,
+      "downloads": 6108,
+      "likes": 444,
       "lastModified": "2026-12-01T13:21:17.000Z",
       "planningGiB": {
         "int4": 4.32,
@@ -64,87 +64,33 @@
     },
     {
       "rank": 3,
-      "id": "ai-sage/GigaChat4-708B-A41B",
-      "name": "GigaChat4-708B-A41B",
-      "author": "ai-sage",
-      "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
-      "parameters": 710235315584,
-      "parameterBillions": 710.24,
-      "trendingScore": 127,
-      "downloads": 1951,
-      "likes": 169,
-      "lastModified": "2026-12-01T12:38:40.000Z",
+      "id": "openbmb/MiniCPM5-15B-A2.5B",
+      "name": "MiniCPM5-15B-A2.5B",
+      "author": "openbmb",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "parameters": 15002556640,
+      "parameterBillions": 15,
+      "trendingScore": 156,
+      "downloads": 15,
+      "likes": 473,
+      "lastModified": "2026-12-03T14:02:41.000Z",
       "planningGiB": {
-        "int4": 396.87,
-        "int8": 793.75,
-        "bf16": 1587.5
+        "int4": 8.38,
+        "int8": 16.77,
+        "bf16": 33.53
       }
     },
     {
       "rank": 4,
-      "id": "ai-sage/GigaChat4-37B-A4B",
-      "name": "GigaChat4-37B-A4B",
-      "author": "ai-sage",
-      "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
-      "parameters": 38257903040,
-      "parameterBillions": 38.26,
-      "trendingScore": 111,
-      "downloads": 2161,
-      "likes": 133,
-      "lastModified": "2026-12-02T21:30:29.000Z",
-      "planningGiB": {
-        "int4": 21.38,
-        "int8": 42.76,
-        "bf16": 85.51
-      }
-    },
-    {
-      "rank": 5,
-      "id": "ccore/Inkling-2-Mini-3D-Coder",
-      "name": "Inkling-2-Mini-3D-Coder",
-      "author": "ccore",
-      "url": "https://huggingface.co/ccore/Inkling-2-Mini-3D-Coder",
-      "parameters": 26388641280,
-      "parameterBillions": 26.39,
-      "trendingScore": 111,
-      "downloads": 62392,
-      "likes": 149,
-      "lastModified": "2026-11-30T16:04:21.000Z",
-      "planningGiB": {
-        "int4": 14.75,
-        "int8": 29.49,
-        "bf16": 58.98
-      }
-    },
-    {
-      "rank": 6,
-      "id": "meta-llama/Meta-Llama-3-8B-Instruct",
-      "name": "Meta-Llama-3-8B-Instruct",
-      "author": "meta-llama",
-      "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
-      "parameters": 8030261248,
-      "parameterBillions": 8.03,
-      "trendingScore": 99,
-      "downloads": 554364,
-      "likes": 6599,
-      "lastModified": "2025-06-18T23:49:51.000Z",
-      "planningGiB": {
-        "int4": 4.49,
-        "int8": 8.97,
-        "bf16": 17.95
-      }
-    },
-    {
-      "rank": 7,
       "id": "OpenUncensored/Ergo-Uncensored",
       "name": "Ergo-Uncensored",
       "author": "OpenUncensored",
       "url": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
       "parameters": 1105550933760,
       "parameterBillions": 1105.55,
-      "trendingScore": 98,
-      "downloads": 303,
-      "likes": 182,
+      "trendingScore": 119.69999999999999,
+      "downloads": 1637,
+      "likes": 246,
       "lastModified": "2026-12-03T00:59:42.000Z",
       "planningGiB": {
         "int4": 617.77,
@@ -153,34 +99,16 @@
       }
     },
     {
-      "rank": 8,
-      "id": "baidu/ERNIE-5.5-Flash-Preview",
-      "name": "ERNIE-5.5-Flash-Preview",
-      "author": "baidu",
-      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
-      "parameters": 299559241286,
-      "parameterBillions": 299.56,
-      "trendingScore": 88,
-      "downloads": 8605,
-      "likes": 387,
-      "lastModified": "2026-11-24T07:17:13.000Z",
-      "planningGiB": {
-        "int4": 167.39,
-        "int8": 334.78,
-        "bf16": 669.57
-      }
-    },
-    {
-      "rank": 9,
+      "rank": 5,
       "id": "RecursiveSI/flint-v1.1",
       "name": "flint-v1.1",
       "author": "RecursiveSI",
       "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
       "parameters": 39785287456,
       "parameterBillions": 39.79,
-      "trendingScore": 75,
-      "downloads": 0,
-      "likes": 77,
+      "trendingScore": 113,
+      "downloads": 693,
+      "likes": 146,
       "lastModified": "2026-12-02T17:08:23.000Z",
       "planningGiB": {
         "int4": 22.23,
@@ -189,34 +117,16 @@
       }
     },
     {
-      "rank": 10,
-      "id": "KRAFTON/Raon-1-mini",
-      "name": "Raon-1-mini",
-      "author": "KRAFTON",
-      "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
-      "parameters": 28783231202,
-      "parameterBillions": 28.78,
-      "trendingScore": 71,
-      "downloads": 3539,
-      "likes": 202,
-      "lastModified": "2026-11-27T08:43:43.000Z",
-      "planningGiB": {
-        "int4": 16.08,
-        "int8": 32.17,
-        "bf16": 64.34
-      }
-    },
-    {
-      "rank": 11,
+      "rank": 6,
       "id": "InfiX-ai/InfiX-V1-base",
       "name": "InfiX-V1-base",
       "author": "InfiX-ai",
       "url": "https://huggingface.co/InfiX-ai/InfiX-V1-base",
       "parameters": 210619581312,
       "parameterBillions": 210.62,
-      "trendingScore": 60.5,
-      "downloads": 2730,
-      "likes": 249,
+      "trendingScore": 66,
+      "downloads": 3662,
+      "likes": 509,
       "lastModified": "2026-12-03T07:01:36.000Z",
       "planningGiB": {
         "int4": 117.69,
@@ -225,21 +135,111 @@
       }
     },
     {
-      "rank": 12,
-      "id": "allenai/olmicro-2.7b-base",
-      "name": "olmicro-2.7b-base",
-      "author": "allenai",
-      "url": "https://huggingface.co/allenai/olmicro-2.7b-base",
-      "parameters": 2688613632,
-      "parameterBillions": 2.69,
-      "trendingScore": 46,
-      "downloads": 10640,
-      "likes": 47,
-      "lastModified": "2026-11-30T10:36:34.000Z",
+      "rank": 7,
+      "id": "ccore/Inkling-2-Mini-3D-Coder",
+      "name": "Inkling-2-Mini-3D-Coder",
+      "author": "ccore",
+      "url": "https://huggingface.co/ccore/Inkling-2-Mini-3D-Coder",
+      "parameters": 26388641280,
+      "parameterBillions": 26.39,
+      "trendingScore": 59.5,
+      "downloads": 79933,
+      "likes": 189,
+      "lastModified": "2026-11-30T16:04:21.000Z",
       "planningGiB": {
-        "int4": 1.5,
-        "int8": 3,
-        "bf16": 6.01
+        "int4": 14.75,
+        "int8": 29.49,
+        "bf16": 58.98
+      }
+    },
+    {
+      "rank": 8,
+      "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "name": "Meta-Llama-3-8B-Instruct",
+      "author": "meta-llama",
+      "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
+      "parameters": 8030261248,
+      "parameterBillions": 8.03,
+      "trendingScore": 47.5,
+      "downloads": 528559,
+      "likes": 6661,
+      "lastModified": "2025-06-18T23:49:51.000Z",
+      "planningGiB": {
+        "int4": 4.49,
+        "int8": 8.97,
+        "bf16": 17.95
+      }
+    },
+    {
+      "rank": 9,
+      "id": "allenai/DR-Tulu2-4B",
+      "name": "DR-Tulu2-4B",
+      "author": "allenai",
+      "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+      "parameters": 4539265536,
+      "parameterBillions": 4.54,
+      "trendingScore": 43,
+      "downloads": 1455,
+      "likes": 45,
+      "lastModified": "2026-12-01T09:02:00.000Z",
+      "planningGiB": {
+        "int4": 2.54,
+        "int8": 5.07,
+        "bf16": 10.15
+      }
+    },
+    {
+      "rank": 10,
+      "id": "ai-sage/GigaChat4-37B-A4B",
+      "name": "GigaChat4-37B-A4B",
+      "author": "ai-sage",
+      "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
+      "parameters": 38257903040,
+      "parameterBillions": 38.26,
+      "trendingScore": 39,
+      "downloads": 2839,
+      "likes": 170,
+      "lastModified": "2026-12-02T21:30:29.000Z",
+      "planningGiB": {
+        "int4": 21.38,
+        "int8": 42.76,
+        "bf16": 85.51
+      }
+    },
+    {
+      "rank": 11,
+      "id": "baidu/ERNIE-5.5-Flash-Preview",
+      "name": "ERNIE-5.5-Flash-Preview",
+      "author": "baidu",
+      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+      "parameters": 299559241286,
+      "parameterBillions": 299.56,
+      "trendingScore": 39,
+      "downloads": 10418,
+      "likes": 425,
+      "lastModified": "2026-11-24T07:17:13.000Z",
+      "planningGiB": {
+        "int4": 167.39,
+        "int8": 334.78,
+        "bf16": 669.57
+      }
+    },
+    {
+      "rank": 12,
+      "id": "inclusionAI/Qwen3.8-27B-UBTree",
+      "name": "Qwen3.8-27B-UBTree",
+      "author": "inclusionAI",
+      "url": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree",
+      "parameters": 1841887774,
+      "parameterBillions": 1.84,
+      "trendingScore": 39,
+      "downloads": 1197,
+      "likes": 40,
+      "lastModified": "2026-12-02T09:09:31.000Z",
+      "planningGiB": {
+        "int4": 1.03,
+        "int8": 2.06,
+        "bf16": 4.12
       }
     }
   ]
