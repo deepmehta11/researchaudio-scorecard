@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:27:39.172Z",
+  "generatedAt": "2026-12-07T08:30:38.216Z",
   "source": {
     "name": "Hugging Face Hub public models API",
     "url": "https://huggingface.co/models?pipeline_tag=text-generation&sort=trending",
@@ -34,9 +34,9 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "parameters": 1105550933760,
       "parameterBillions": 1105.55,
-      "trendingScore": 1953,
-      "downloads": 20274,
-      "likes": 2413,
+      "trendingScore": 2030,
+      "downloads": 22534,
+      "likes": 2577,
       "lastModified": "2026-12-04T03:30:35.000Z",
       "planningGiB": {
         "int4": 617.77,
@@ -52,9 +52,9 @@
       "url": "https://huggingface.co/google/cellgemma-e4b",
       "parameters": 7730531370,
       "parameterBillions": 7.73,
-      "trendingScore": 405,
-      "downloads": 12619,
-      "likes": 601,
+      "trendingScore": 435,
+      "downloads": 14517,
+      "likes": 670,
       "lastModified": "2026-12-01T13:21:17.000Z",
       "planningGiB": {
         "int4": 4.32,
@@ -70,9 +70,9 @@
       "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
       "parameters": 15002556640,
       "parameterBillions": 15,
-      "trendingScore": 213,
-      "downloads": 6248,
-      "likes": 831,
+      "trendingScore": 241,
+      "downloads": 11332,
+      "likes": 924,
       "lastModified": "2026-12-03T14:02:41.000Z",
       "planningGiB": {
         "int4": 8.38,
@@ -88,9 +88,9 @@
       "url": "https://huggingface.co/black-forest-labs/flung-8b",
       "parameters": 9032087168,
       "parameterBillions": 9.03,
-      "trendingScore": 164,
-      "downloads": 621,
-      "likes": 229,
+      "trendingScore": 206,
+      "downloads": 1456,
+      "likes": 305,
       "lastModified": "2026-12-04T10:24:28.000Z",
       "planningGiB": {
         "int4": 5.05,
@@ -106,9 +106,9 @@
       "url": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
       "parameters": 1105550933760,
       "parameterBillions": 1105.55,
-      "trendingScore": 101,
-      "downloads": 2778,
-      "likes": 362,
+      "trendingScore": 104,
+      "downloads": 3420,
+      "likes": 406,
       "lastModified": "2026-12-05T21:22:11.000Z",
       "planningGiB": {
         "int4": 617.77,
@@ -124,9 +124,9 @@
       "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
       "parameters": 39785287456,
       "parameterBillions": 39.79,
-      "trendingScore": 70,
-      "downloads": 2085,
-      "likes": 244,
+      "trendingScore": 71,
+      "downloads": 2659,
+      "likes": 251,
       "lastModified": "2026-12-02T17:08:23.000Z",
       "planningGiB": {
         "int4": 22.23,
@@ -142,10 +142,10 @@
       "url": "https://huggingface.co/InfiX-ai/InfiX-V1-base",
       "parameters": 210619581312,
       "parameterBillions": 210.62,
-      "trendingScore": 55.5,
-      "downloads": 4667,
-      "likes": 496,
-      "lastModified": "2026-12-03T07:01:36.000Z",
+      "trendingScore": 57,
+      "downloads": 4872,
+      "likes": 655,
+      "lastModified": "2026-12-07T02:41:49.000Z",
       "planningGiB": {
         "int4": 117.69,
         "int8": 235.39,
@@ -154,24 +154,6 @@
     },
     {
       "rank": 8,
-      "id": "ccore/Inkling-2-Mini-3D-Coder",
-      "name": "Inkling-2-Mini-3D-Coder",
-      "author": "ccore",
-      "url": "https://huggingface.co/ccore/Inkling-2-Mini-3D-Coder",
-      "parameters": 26388641280,
-      "parameterBillions": 26.39,
-      "trendingScore": 54.5,
-      "downloads": 109246,
-      "likes": 267,
-      "lastModified": "2026-11-30T16:04:21.000Z",
-      "planningGiB": {
-        "int4": 14.75,
-        "int8": 29.49,
-        "bf16": 58.98
-      }
-    },
-    {
-      "rank": 9,
       "id": "meta-llama/Meta-Llama-3-8B-Instruct",
       "name": "Meta-Llama-3-8B-Instruct",
       "author": "meta-llama",
@@ -180,7 +162,7 @@
       "parameterBillions": 8.03,
       "trendingScore": 49.5,
       "downloads": 540249,
-      "likes": 6785,
+      "likes": 6820,
       "lastModified": "2025-06-18T23:49:51.000Z",
       "planningGiB": {
         "int4": 4.49,
@@ -189,16 +171,16 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "XHToken/Spark-X2.6-4B",
       "name": "Spark-X2.6-4B",
       "author": "XHToken",
       "url": "https://huggingface.co/XHToken/Spark-X2.6-4B",
       "parameters": 4112079360,
       "parameterBillions": 4.11,
-      "trendingScore": 39,
-      "downloads": 28997,
-      "likes": 1000,
+      "trendingScore": 38,
+      "downloads": 27471,
+      "likes": 1002,
       "lastModified": "2026-12-03T06:14:23.000Z",
       "planningGiB": {
         "int4": 2.3,
@@ -207,16 +189,16 @@
       }
     },
     {
-      "rank": 11,
+      "rank": 10,
       "id": "alesha-pro/I-Deleted-Linux-ZeroApp-2B",
       "name": "I-Deleted-Linux-ZeroApp-2B",
       "author": "alesha-pro",
       "url": "https://huggingface.co/alesha-pro/I-Deleted-Linux-ZeroApp-2B",
       "parameters": 2516756480,
       "parameterBillions": 2.52,
-      "trendingScore": 35,
-      "downloads": 2459,
-      "likes": 107,
+      "trendingScore": 36.5,
+      "downloads": 3297,
+      "likes": 110,
       "lastModified": "2026-11-30T13:32:01.000Z",
       "planningGiB": {
         "int4": 1.41,
@@ -225,21 +207,39 @@
       }
     },
     {
-      "rank": 12,
-      "id": "inclusionAI/LingSante-3.1-flash",
-      "name": "LingSante-3.1-flash",
-      "author": "inclusionAI",
-      "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
-      "parameters": 572120680768,
-      "parameterBillions": 572.12,
-      "trendingScore": 34,
-      "downloads": 4614,
-      "likes": 205,
-      "lastModified": "2026-12-01T03:21:48.000Z",
+      "rank": 11,
+      "id": "soketlabs/EKA-1",
+      "name": "EKA-1",
+      "author": "soketlabs",
+      "url": "https://huggingface.co/soketlabs/EKA-1",
+      "parameters": 26300483392,
+      "parameterBillions": 26.3,
+      "trendingScore": 35.5,
+      "downloads": 1785,
+      "likes": 110,
+      "lastModified": "2026-12-07T08:27:57.000Z",
       "planningGiB": {
-        "int4": 319.7,
-        "int8": 639.39,
-        "bf16": 1278.79
+        "int4": 14.7,
+        "int8": 29.39,
+        "bf16": 58.79
+      }
+    },
+    {
+      "rank": 12,
+      "id": "Amazon-FMR/Ergo-mxfp8",
+      "name": "Ergo-mxfp8",
+      "author": "Amazon-FMR",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo-mxfp8",
+      "parameters": 1139373801216,
+      "parameterBillions": 1139.37,
+      "trendingScore": 34,
+      "downloads": 2021,
+      "likes": 38,
+      "lastModified": "2026-12-02T17:56:58.000Z",
+      "planningGiB": {
+        "int4": 636.67,
+        "int8": 1273.35,
+        "bf16": 2546.7
       }
     }
   ]
