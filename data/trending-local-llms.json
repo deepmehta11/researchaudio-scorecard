@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:30:38.216Z",
+  "generatedAt": "2026-12-08T08:29:17.371Z",
   "source": {
     "name": "Hugging Face Hub public models API",
     "url": "https://huggingface.co/models?pipeline_tag=text-generation&sort=trending",
@@ -34,9 +34,9 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "parameters": 1105550933760,
       "parameterBillions": 1105.55,
-      "trendingScore": 2030,
-      "downloads": 22534,
-      "likes": 2577,
+      "trendingScore": 2078,
+      "downloads": 27306,
+      "likes": 2691,
       "lastModified": "2026-12-04T03:30:35.000Z",
       "planningGiB": {
         "int4": 617.77,
@@ -52,9 +52,9 @@
       "url": "https://huggingface.co/google/cellgemma-e4b",
       "parameters": 7730531370,
       "parameterBillions": 7.73,
-      "trendingScore": 435,
-      "downloads": 14517,
-      "likes": 670,
+      "trendingScore": 455,
+      "downloads": 16530,
+      "likes": 723,
       "lastModified": "2026-12-01T13:21:17.000Z",
       "planningGiB": {
         "int4": 4.32,
@@ -70,9 +70,9 @@
       "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
       "parameters": 15002556640,
       "parameterBillions": 15,
-      "trendingScore": 241,
-      "downloads": 11332,
-      "likes": 924,
+      "trendingScore": 256.5,
+      "downloads": 16940,
+      "likes": 997,
       "lastModified": "2026-12-03T14:02:41.000Z",
       "planningGiB": {
         "int4": 8.38,
@@ -88,9 +88,9 @@
       "url": "https://huggingface.co/black-forest-labs/flung-8b",
       "parameters": 9032087168,
       "parameterBillions": 9.03,
-      "trendingScore": 206,
-      "downloads": 1456,
-      "likes": 305,
+      "trendingScore": 117,
+      "downloads": 2217,
+      "likes": 356,
       "lastModified": "2026-12-04T10:24:28.000Z",
       "planningGiB": {
         "int4": 5.05,
@@ -106,9 +106,9 @@
       "url": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
       "parameters": 1105550933760,
       "parameterBillions": 1105.55,
-      "trendingScore": 104,
-      "downloads": 3420,
-      "likes": 406,
+      "trendingScore": 108.5,
+      "downloads": 3869,
+      "likes": 439,
       "lastModified": "2026-12-05T21:22:11.000Z",
       "planningGiB": {
         "int4": 617.77,
@@ -124,9 +124,9 @@
       "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
       "parameters": 39785287456,
       "parameterBillions": 39.79,
-      "trendingScore": 71,
-      "downloads": 2659,
-      "likes": 251,
+      "trendingScore": 75,
+      "downloads": 3290,
+      "likes": 288,
       "lastModified": "2026-12-02T17:08:23.000Z",
       "planningGiB": {
         "int4": 22.23,
@@ -136,38 +136,38 @@
     },
     {
       "rank": 7,
-      "id": "InfiX-ai/InfiX-V1-base",
-      "name": "InfiX-V1-base",
-      "author": "InfiX-ai",
-      "url": "https://huggingface.co/InfiX-ai/InfiX-V1-base",
-      "parameters": 210619581312,
-      "parameterBillions": 210.62,
-      "trendingScore": 57,
-      "downloads": 4872,
-      "likes": 655,
-      "lastModified": "2026-12-07T02:41:49.000Z",
-      "planningGiB": {
-        "int4": 117.69,
-        "int8": 235.39,
-        "bf16": 470.77
-      }
-    },
-    {
-      "rank": 8,
       "id": "meta-llama/Meta-Llama-3-8B-Instruct",
       "name": "Meta-Llama-3-8B-Instruct",
       "author": "meta-llama",
       "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
       "parameters": 8030261248,
       "parameterBillions": 8.03,
-      "trendingScore": 49.5,
-      "downloads": 540249,
-      "likes": 6820,
+      "trendingScore": 49,
+      "downloads": 564139,
+      "likes": 6882,
       "lastModified": "2025-06-18T23:49:51.000Z",
       "planningGiB": {
         "int4": 4.49,
         "int8": 8.97,
         "bf16": 17.95
+      }
+    },
+    {
+      "rank": 8,
+      "id": "abhisheke203/cadence-9b",
+      "name": "cadence-9b",
+      "author": "abhisheke203",
+      "url": "https://huggingface.co/abhisheke203/cadence-9b",
+      "parameters": 8953803264,
+      "parameterBillions": 8.95,
+      "trendingScore": 44,
+      "downloads": 0,
+      "likes": 44,
+      "lastModified": "2026-12-07T09:12:49.000Z",
+      "planningGiB": {
+        "int4": 5,
+        "int8": 10.01,
+        "bf16": 20.01
       }
     },
     {
@@ -178,10 +178,10 @@
       "url": "https://huggingface.co/XHToken/Spark-X2.6-4B",
       "parameters": 4112079360,
       "parameterBillions": 4.11,
-      "trendingScore": 38,
-      "downloads": 27471,
-      "likes": 1002,
-      "lastModified": "2026-12-03T06:14:23.000Z",
+      "trendingScore": 40,
+      "downloads": 27181,
+      "likes": 1006,
+      "lastModified": "2026-12-07T12:21:27.000Z",
       "planningGiB": {
         "int4": 2.3,
         "int8": 4.6,
@@ -190,20 +190,20 @@
     },
     {
       "rank": 10,
-      "id": "alesha-pro/I-Deleted-Linux-ZeroApp-2B",
-      "name": "I-Deleted-Linux-ZeroApp-2B",
-      "author": "alesha-pro",
-      "url": "https://huggingface.co/alesha-pro/I-Deleted-Linux-ZeroApp-2B",
-      "parameters": 2516756480,
-      "parameterBillions": 2.52,
-      "trendingScore": 36.5,
-      "downloads": 3297,
-      "likes": 110,
-      "lastModified": "2026-11-30T13:32:01.000Z",
+      "id": "Gryphe/Qwen4-35B-A3B-StyleTune",
+      "name": "Qwen4-35B-A3B-StyleTune",
+      "author": "Gryphe",
+      "url": "https://huggingface.co/Gryphe/Qwen4-35B-A3B-StyleTune",
+      "parameters": 56823261843,
+      "parameterBillions": 56.82,
+      "trendingScore": 40,
+      "downloads": 403,
+      "likes": 40,
+      "lastModified": "2026-12-06T09:52:01.000Z",
       "planningGiB": {
-        "int4": 1.41,
-        "int8": 2.81,
-        "bf16": 5.63
+        "int4": 31.75,
+        "int8": 63.5,
+        "bf16": 127.01
       }
     },
     {
@@ -214,10 +214,10 @@
       "url": "https://huggingface.co/soketlabs/EKA-1",
       "parameters": 26300483392,
       "parameterBillions": 26.3,
-      "trendingScore": 35.5,
-      "downloads": 1785,
-      "likes": 110,
-      "lastModified": "2026-12-07T08:27:57.000Z",
+      "trendingScore": 37,
+      "downloads": 2777,
+      "likes": 114,
+      "lastModified": "2026-12-07T08:34:06.000Z",
       "planningGiB": {
         "int4": 14.7,
         "int8": 29.39,
@@ -226,20 +226,20 @@
     },
     {
       "rank": 12,
-      "id": "Amazon-FMR/Ergo-mxfp8",
-      "name": "Ergo-mxfp8",
-      "author": "Amazon-FMR",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo-mxfp8",
-      "parameters": 1139373801216,
-      "parameterBillions": 1139.37,
-      "trendingScore": 34,
-      "downloads": 2021,
-      "likes": 38,
-      "lastModified": "2026-12-02T17:56:58.000Z",
+      "id": "MubitLabs/Mubit-Qwen4-35B-A3B-NGram-Memory-512",
+      "name": "Mubit-Qwen4-35B-A3B-NGram-Memory-512",
+      "author": "MubitLabs",
+      "url": "https://huggingface.co/MubitLabs/Mubit-Qwen4-35B-A3B-NGram-Memory-512",
+      "parameters": 56823261843,
+      "parameterBillions": 56.82,
+      "trendingScore": 36,
+      "downloads": 637,
+      "likes": 37,
+      "lastModified": "2026-12-06T04:44:07.000Z",
       "planningGiB": {
-        "int4": 636.67,
-        "int8": 1273.35,
-        "bf16": 2546.7
+        "int4": 31.75,
+        "int8": 63.5,
+        "bf16": 127.01
       }
     }
   ]
