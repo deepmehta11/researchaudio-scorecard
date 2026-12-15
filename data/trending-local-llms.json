@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:34:49.866Z",
+  "generatedAt": "2026-12-15T08:33:52.089Z",
   "source": {
     "name": "Hugging Face Hub public models API",
     "url": "https://huggingface.co/models?pipeline_tag=text-generation&sort=trending",
@@ -34,9 +34,9 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "parameters": 4169800704,
       "parameterBillions": 4.17,
-      "trendingScore": 587,
-      "downloads": 10420,
-      "likes": 1470,
+      "trendingScore": 610,
+      "downloads": 12974,
+      "likes": 1525,
       "lastModified": "2026-12-11T05:36:43.000Z",
       "planningGiB": {
         "int4": 2.33,
@@ -46,33 +46,15 @@
     },
     {
       "rank": 2,
-      "id": "Amazon-FMR/Ergo",
-      "name": "Ergo",
-      "author": "Amazon-FMR",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "parameters": 1105550933760,
-      "parameterBillions": 1105.55,
-      "trendingScore": 255,
-      "downloads": 51784,
-      "likes": 3148,
-      "lastModified": "2026-12-04T03:30:35.000Z",
-      "planningGiB": {
-        "int4": 617.77,
-        "int8": 1235.55,
-        "bf16": 2471.1
-      }
-    },
-    {
-      "rank": 3,
       "id": "BILGEM-AI/Bilge-9B-base",
       "name": "Bilge-9B-base",
       "author": "BILGEM-AI",
       "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
       "parameters": 9031693312,
       "parameterBillions": 9.03,
-      "trendingScore": 222,
-      "downloads": 3366,
-      "likes": 418,
+      "trendingScore": 247,
+      "downloads": 4685,
+      "likes": 487,
       "lastModified": "2026-12-11T07:30:51.000Z",
       "planningGiB": {
         "int4": 5.05,
@@ -81,34 +63,34 @@
       }
     },
     {
-      "rank": 4,
-      "id": "openbmb/MiniCPM5-15B-A2.5B",
-      "name": "MiniCPM5-15B-A2.5B",
-      "author": "openbmb",
-      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-      "parameters": 15002556640,
-      "parameterBillions": 15,
-      "trendingScore": 130,
-      "downloads": 48561,
-      "likes": 1326,
-      "lastModified": "2026-12-03T14:02:41.000Z",
+      "rank": 3,
+      "id": "Amazon-FMR/Ergo",
+      "name": "Ergo",
+      "author": "Amazon-FMR",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "parameters": 1105550933760,
+      "parameterBillions": 1105.55,
+      "trendingScore": 210,
+      "downloads": 54345,
+      "likes": 3176,
+      "lastModified": "2026-12-04T03:30:35.000Z",
       "planningGiB": {
-        "int4": 8.38,
-        "int8": 16.77,
-        "bf16": 33.53
+        "int4": 617.77,
+        "int8": 1235.55,
+        "bf16": 2471.1
       }
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "Zyphra/ZAYA1.5-8B-Diffusion",
       "name": "ZAYA1.5-8B-Diffusion",
       "author": "Zyphra",
       "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
       "parameters": 9511905784,
       "parameterBillions": 9.51,
-      "trendingScore": 120,
-      "downloads": 1413,
-      "likes": 169,
+      "trendingScore": 130,
+      "downloads": 1973,
+      "likes": 209,
       "lastModified": "2026-12-10T21:47:46.000Z",
       "planningGiB": {
         "int4": 5.32,
@@ -117,16 +99,16 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 5,
       "id": "meta-llama/Meta-Llama-3-8B-Instruct",
       "name": "Meta-Llama-3-8B-Instruct",
       "author": "meta-llama",
       "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
       "parameters": 8030261248,
       "parameterBillions": 8.03,
-      "trendingScore": 115,
-      "downloads": 556499,
-      "likes": 7307,
+      "trendingScore": 123,
+      "downloads": 554204,
+      "likes": 7381,
       "lastModified": "2025-06-18T23:49:51.000Z",
       "planningGiB": {
         "int4": 4.49,
@@ -135,21 +117,39 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "nokeepai/Qwen4-35B-A3B-Unbound",
       "name": "Qwen4-35B-A3B-Unbound",
       "author": "nokeepai",
       "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound",
       "parameters": 56823261843,
       "parameterBillions": 56.82,
-      "trendingScore": 106.39999999999999,
-      "downloads": 3104,
-      "likes": 203,
+      "trendingScore": 110.6,
+      "downloads": 4081,
+      "likes": 259,
       "lastModified": "2026-12-13T14:48:38.000Z",
       "planningGiB": {
         "int4": 31.75,
         "int8": 63.5,
         "bf16": 127.01
+      }
+    },
+    {
+      "rank": 7,
+      "id": "openbmb/MiniCPM5-15B-A2.5B",
+      "name": "MiniCPM5-15B-A2.5B",
+      "author": "openbmb",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "parameters": 15002556640,
+      "parameterBillions": 15,
+      "trendingScore": 107,
+      "downloads": 55167,
+      "likes": 1370,
+      "lastModified": "2026-12-14T08:52:29.000Z",
+      "planningGiB": {
+        "int4": 8.38,
+        "int8": 16.77,
+        "bf16": 33.53
       }
     },
     {
@@ -160,9 +160,9 @@
       "url": "https://huggingface.co/black-forest-labs/flung-8b",
       "parameters": 9032087168,
       "parameterBillions": 9.03,
-      "trendingScore": 103,
-      "downloads": 6390,
-      "likes": 623,
+      "trendingScore": 77,
+      "downloads": 6858,
+      "likes": 643,
       "lastModified": "2026-12-04T10:24:28.000Z",
       "planningGiB": {
         "int4": 5.05,
@@ -172,51 +172,15 @@
     },
     {
       "rank": 9,
-      "id": "abhisheke203/cadence-9b",
-      "name": "cadence-9b",
-      "author": "abhisheke203",
-      "url": "https://huggingface.co/abhisheke203/cadence-9b",
-      "parameters": 8953803264,
-      "parameterBillions": 8.95,
-      "trendingScore": 91,
-      "downloads": 2402,
-      "likes": 333,
-      "lastModified": "2026-12-10T05:41:56.000Z",
-      "planningGiB": {
-        "int4": 5,
-        "int8": 10.01,
-        "bf16": 20.01
-      }
-    },
-    {
-      "rank": 10,
-      "id": "google/cellgemma-e4b",
-      "name": "cellgemma-e4b",
-      "author": "google",
-      "url": "https://huggingface.co/google/cellgemma-e4b",
-      "parameters": 7730531370,
-      "parameterBillions": 7.73,
-      "trendingScore": 76,
-      "downloads": 25406,
-      "likes": 981,
-      "lastModified": "2026-12-01T13:21:17.000Z",
-      "planningGiB": {
-        "int4": 4.32,
-        "int8": 8.64,
-        "bf16": 17.28
-      }
-    },
-    {
-      "rank": 11,
       "id": "Rhine-AI/basil-1b",
       "name": "basil-1b",
       "author": "Rhine-AI",
       "url": "https://huggingface.co/Rhine-AI/basil-1b",
       "parameters": 1000251680,
       "parameterBillions": 1,
-      "trendingScore": 58,
-      "downloads": 971,
-      "likes": 59,
+      "trendingScore": 61,
+      "downloads": 1338,
+      "likes": 62,
       "lastModified": "2026-12-08T14:29:41.000Z",
       "planningGiB": {
         "int4": 0.56,
@@ -225,21 +189,57 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 10,
       "id": "zai-org/GLM-5.3",
       "name": "GLM-5.3",
       "author": "zai-org",
       "url": "https://huggingface.co/zai-org/GLM-5.3",
       "parameters": 753329940480,
       "parameterBillions": 753.33,
-      "trendingScore": 55,
-      "downloads": 584755,
-      "likes": 2603,
+      "trendingScore": 60,
+      "downloads": 586260,
+      "likes": 2609,
       "lastModified": "2026-10-14T12:22:48.000Z",
       "planningGiB": {
         "int4": 420.96,
         "int8": 841.91,
         "bf16": 1683.82
+      }
+    },
+    {
+      "rank": 11,
+      "id": "Aleph-Alpha/Bienenelfe-Mini",
+      "name": "Bienenelfe-Mini",
+      "author": "Aleph-Alpha",
+      "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+      "parameters": 11924513024,
+      "parameterBillions": 11.92,
+      "trendingScore": 59,
+      "downloads": 1461,
+      "likes": 60,
+      "lastModified": "2026-12-12T09:05:21.000Z",
+      "planningGiB": {
+        "int4": 6.66,
+        "int8": 13.33,
+        "bf16": 26.65
+      }
+    },
+    {
+      "rank": 12,
+      "id": "google/cellgemma-e4b",
+      "name": "cellgemma-e4b",
+      "author": "google",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "parameters": 7730531370,
+      "parameterBillions": 7.73,
+      "trendingScore": 58,
+      "downloads": 26741,
+      "likes": 984,
+      "lastModified": "2026-12-01T13:21:17.000Z",
+      "planningGiB": {
+        "int4": 4.32,
+        "int8": 8.64,
+        "bf16": 17.28
       }
     }
   ]
