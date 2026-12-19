@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:27:37.252Z",
+  "generatedAt": "2026-12-19T08:25:51.832Z",
   "source": {
     "name": "Hugging Face Hub public models API",
     "url": "https://huggingface.co/models?pipeline_tag=text-generation&sort=trending",
@@ -28,33 +28,15 @@
   "models": [
     {
       "rank": 1,
-      "id": "BILGEM-AI/Bilge-9B-base",
-      "name": "Bilge-9B-base",
-      "author": "BILGEM-AI",
-      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
-      "parameters": 9031693312,
-      "parameterBillions": 9.03,
-      "trendingScore": 280,
-      "downloads": 7510,
-      "likes": 665,
-      "lastModified": "2026-12-11T07:30:51.000Z",
-      "planningGiB": {
-        "int4": 5.05,
-        "int8": 10.09,
-        "bf16": 20.19
-      }
-    },
-    {
-      "rank": 2,
       "id": "Nanbeige/Nanbeige4.3-3B",
       "name": "Nanbeige4.3-3B",
       "author": "Nanbeige",
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "parameters": 4169800704,
       "parameterBillions": 4.17,
-      "trendingScore": 239,
-      "downloads": 18506,
-      "likes": 1704,
+      "trendingScore": 179,
+      "downloads": 19732,
+      "likes": 1714,
       "lastModified": "2026-12-11T05:36:43.000Z",
       "planningGiB": {
         "int4": 2.33,
@@ -63,39 +45,57 @@
       }
     },
     {
-      "rank": 3,
-      "id": "Amazon-FMR/Ergo",
-      "name": "Ergo",
-      "author": "Amazon-FMR",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "parameters": 1105550933760,
-      "parameterBillions": 1105.55,
-      "trendingScore": 139,
-      "downloads": 67266,
-      "likes": 3355,
-      "lastModified": "2026-12-04T03:30:35.000Z",
-      "planningGiB": {
-        "int4": 617.77,
-        "int8": 1235.55,
-        "bf16": 2471.1
-      }
-    },
-    {
-      "rank": 4,
+      "rank": 2,
       "id": "nvidia/Qwen4-35B-A3B-NVFP4",
       "name": "Qwen4-35B-A3B-NVFP4",
       "author": "nvidia",
       "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
       "parameters": 39858509681,
       "parameterBillions": 39.86,
-      "trendingScore": 132,
-      "downloads": 3092,
-      "likes": 217,
+      "trendingScore": 149,
+      "downloads": 6679,
+      "likes": 262,
       "lastModified": "2026-12-17T18:49:20.000Z",
       "planningGiB": {
         "int4": 22.27,
         "int8": 44.55,
         "bf16": 89.09
+      }
+    },
+    {
+      "rank": 3,
+      "id": "GeneralReasoning/Relic-Y2K-20B-Chat",
+      "name": "Relic-Y2K-20B-Chat",
+      "author": "GeneralReasoning",
+      "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "parameters": 20356438400,
+      "parameterBillions": 20.36,
+      "trendingScore": 149,
+      "downloads": 437,
+      "likes": 188,
+      "lastModified": "2026-12-17T13:49:21.000Z",
+      "planningGiB": {
+        "int4": 11.38,
+        "int8": 22.75,
+        "bf16": 45.5
+      }
+    },
+    {
+      "rank": 4,
+      "id": "BILGEM-AI/Bilge-9B-base",
+      "name": "Bilge-9B-base",
+      "author": "BILGEM-AI",
+      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+      "parameters": 9031693312,
+      "parameterBillions": 9.03,
+      "trendingScore": 137,
+      "downloads": 8122,
+      "likes": 668,
+      "lastModified": "2026-12-11T07:30:51.000Z",
+      "planningGiB": {
+        "int4": 5.05,
+        "int8": 10.09,
+        "bf16": 20.19
       }
     },
     {
@@ -106,9 +106,9 @@
       "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
       "parameters": 27356728560,
       "parameterBillions": 27.36,
-      "trendingScore": 120,
-      "downloads": 139,
-      "likes": 142,
+      "trendingScore": 136,
+      "downloads": 545,
+      "likes": 194,
       "lastModified": "2026-12-16T19:29:14.000Z",
       "planningGiB": {
         "int4": 15.29,
@@ -118,69 +118,33 @@
     },
     {
       "rank": 6,
-      "id": "meta-llama/Meta-Llama-3-8B-Instruct",
-      "name": "Meta-Llama-3-8B-Instruct",
-      "author": "meta-llama",
-      "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
-      "parameters": 8030261248,
-      "parameterBillions": 8.03,
-      "trendingScore": 111,
-      "downloads": 554133,
-      "likes": 7583,
-      "lastModified": "2025-06-18T23:49:51.000Z",
+      "id": "HuggingFaceSwarms/SmolSwarm-9B",
+      "name": "SmolSwarm-9B",
+      "author": "HuggingFaceSwarms",
+      "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+      "parameters": 9409813744,
+      "parameterBillions": 9.41,
+      "trendingScore": 125,
+      "downloads": 198,
+      "likes": 175,
+      "lastModified": "2026-12-17T16:01:29.000Z",
       "planningGiB": {
-        "int4": 4.49,
-        "int8": 8.97,
-        "bf16": 17.95
+        "int4": 5.26,
+        "int8": 10.52,
+        "bf16": 21.03
       }
     },
     {
       "rank": 7,
-      "id": "nokeepai/Qwen4-35B-A3B-Unbound",
-      "name": "Qwen4-35B-A3B-Unbound",
-      "author": "nokeepai",
-      "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound",
-      "parameters": 56823261843,
-      "parameterBillions": 56.82,
-      "trendingScore": 100.1,
-      "downloads": 5818,
-      "likes": 378,
-      "lastModified": "2026-12-13T14:48:38.000Z",
-      "planningGiB": {
-        "int4": 31.75,
-        "int8": 63.5,
-        "bf16": 127.01
-      }
-    },
-    {
-      "rank": 8,
-      "id": "Zyphra/ZAYA1.5-8B-Diffusion",
-      "name": "ZAYA1.5-8B-Diffusion",
-      "author": "Zyphra",
-      "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
-      "parameters": 9511905784,
-      "parameterBillions": 9.51,
-      "trendingScore": 88,
-      "downloads": 3673,
-      "likes": 315,
-      "lastModified": "2026-12-10T21:47:46.000Z",
-      "planningGiB": {
-        "int4": 5.32,
-        "int8": 10.63,
-        "bf16": 21.26
-      }
-    },
-    {
-      "rank": 9,
       "id": "perplexity-ai/hydra-1-flash",
       "name": "hydra-1-flash",
       "author": "perplexity-ai",
       "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
       "parameters": 321323031390,
       "parameterBillions": 321.32,
-      "trendingScore": 87,
-      "downloads": 170,
-      "likes": 88,
+      "trendingScore": 120,
+      "downloads": 508,
+      "likes": 160,
       "lastModified": "2026-12-16T16:36:43.000Z",
       "planningGiB": {
         "int4": 179.55,
@@ -189,57 +153,93 @@
       }
     },
     {
-      "rank": 10,
-      "id": "Maincode/Matilda-Quokka-1-40B",
-      "name": "Matilda-Quokka-1-40B",
-      "author": "Maincode",
-      "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
-      "parameters": 39098816256,
-      "parameterBillions": 39.1,
-      "trendingScore": 86,
-      "downloads": 18,
-      "likes": 224,
-      "lastModified": "2026-12-17T13:03:28.000Z",
+      "rank": 8,
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+      "author": "nvidia",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "parameters": 31577937344,
+      "parameterBillions": 31.58,
+      "trendingScore": 109,
+      "downloads": 0,
+      "likes": 114,
+      "lastModified": "2026-12-19T00:12:06.000Z",
       "planningGiB": {
-        "int4": 21.85,
-        "int8": 43.7,
-        "bf16": 87.39
+        "int4": 17.65,
+        "int8": 35.29,
+        "bf16": 70.58
+      }
+    },
+    {
+      "rank": 9,
+      "id": "Amazon-FMR/Ergo",
+      "name": "Ergo",
+      "author": "Amazon-FMR",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "parameters": 1105550933760,
+      "parameterBillions": 1105.55,
+      "trendingScore": 105,
+      "downloads": 69969,
+      "likes": 3335,
+      "lastModified": "2026-12-04T03:30:35.000Z",
+      "planningGiB": {
+        "int4": 617.77,
+        "int8": 1235.55,
+        "bf16": 2471.1
+      }
+    },
+    {
+      "rank": 10,
+      "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "name": "Meta-Llama-3-8B-Instruct",
+      "author": "meta-llama",
+      "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
+      "parameters": 8030261248,
+      "parameterBillions": 8.03,
+      "trendingScore": 101,
+      "downloads": 546524,
+      "likes": 7632,
+      "lastModified": "2025-06-18T23:49:51.000Z",
+      "planningGiB": {
+        "int4": 4.49,
+        "int8": 8.97,
+        "bf16": 17.95
       }
     },
     {
       "rank": 11,
+      "id": "nokeepai/Qwen4-35B-A3B-Unbound",
+      "name": "Qwen4-35B-A3B-Unbound",
+      "author": "nokeepai",
+      "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound",
+      "parameters": 56823261843,
+      "parameterBillions": 56.82,
+      "trendingScore": 93.1,
+      "downloads": 6421,
+      "likes": 420,
+      "lastModified": "2026-12-13T14:48:38.000Z",
+      "planningGiB": {
+        "int4": 31.75,
+        "int8": 63.5,
+        "bf16": 127.01
+      }
+    },
+    {
+      "rank": 12,
       "id": "Aleph-Alpha/Bienenelfe-Mini",
       "name": "Bienenelfe-Mini",
       "author": "Aleph-Alpha",
       "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
       "parameters": 11924513024,
       "parameterBillions": 11.92,
-      "trendingScore": 82,
-      "downloads": 3215,
-      "likes": 157,
+      "trendingScore": 85,
+      "downloads": 3487,
+      "likes": 184,
       "lastModified": "2026-12-18T07:34:18.000Z",
       "planningGiB": {
         "int4": 6.66,
         "int8": 13.33,
         "bf16": 26.65
-      }
-    },
-    {
-      "rank": 12,
-      "id": "HuggingFaceSwarms/SmolSwarm-9B",
-      "name": "SmolSwarm-9B",
-      "author": "HuggingFaceSwarms",
-      "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
-      "parameters": 9409813744,
-      "parameterBillions": 9.41,
-      "trendingScore": 64,
-      "downloads": 5,
-      "likes": 64,
-      "lastModified": "2026-12-17T16:01:29.000Z",
-      "planningGiB": {
-        "int4": 5.26,
-        "int8": 10.52,
-        "bf16": 21.03
       }
     }
   ]
