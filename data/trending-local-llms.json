@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:28:19.828Z",
+  "generatedAt": "2026-12-24T08:29:14.206Z",
   "source": {
     "name": "Hugging Face Hub public models API",
     "url": "https://huggingface.co/models?pipeline_tag=text-generation&sort=trending",
@@ -34,10 +34,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "parameters": 31577937344,
       "parameterBillions": 31.58,
-      "trendingScore": 686,
-      "downloads": 11344,
-      "likes": 872,
-      "lastModified": "2026-12-22T09:20:07.000Z",
+      "trendingScore": 725,
+      "downloads": 14012,
+      "likes": 961,
+      "lastModified": "2026-12-23T22:19:24.000Z",
       "planningGiB": {
         "int4": 17.65,
         "int8": 35.29,
@@ -46,15 +46,33 @@
     },
     {
       "rank": 2,
+      "id": "zai-org/GLM-5.4",
+      "name": "GLM-5.4",
+      "author": "zai-org",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "parameters": 753985860610,
+      "parameterBillions": 753.99,
+      "trendingScore": 597,
+      "downloads": 328,
+      "likes": 664,
+      "lastModified": "2026-12-23T15:32:13.000Z",
+      "planningGiB": {
+        "int4": 421.32,
+        "int8": 842.64,
+        "bf16": 1685.29
+      }
+    },
+    {
+      "rank": 3,
       "id": "GeneralReasoning/Relic-Y2K-20B-Chat",
       "name": "Relic-Y2K-20B-Chat",
       "author": "GeneralReasoning",
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
       "parameters": 20356438400,
       "parameterBillions": 20.36,
-      "trendingScore": 261,
-      "downloads": 2840,
-      "likes": 440,
+      "trendingScore": 276,
+      "downloads": 3354,
+      "likes": 494,
       "lastModified": "2026-12-21T14:37:39.000Z",
       "planningGiB": {
         "int4": 11.38,
@@ -63,16 +81,16 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "HuggingFaceSwarms/SmolSwarm-9B",
       "name": "SmolSwarm-9B",
       "author": "HuggingFaceSwarms",
       "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
       "parameters": 9409813744,
       "parameterBillions": 9.41,
-      "trendingScore": 195,
-      "downloads": 1977,
-      "likes": 382,
+      "trendingScore": 210,
+      "downloads": 2471,
+      "likes": 425,
       "lastModified": "2026-12-17T16:01:29.000Z",
       "planningGiB": {
         "int4": 5.26,
@@ -81,16 +99,16 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "perplexity-ai/hydra-1-flash",
       "name": "hydra-1-flash",
       "author": "perplexity-ai",
       "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
       "parameters": 321323031390,
       "parameterBillions": 321.32,
-      "trendingScore": 155,
-      "downloads": 1698,
-      "likes": 320,
+      "trendingScore": 136,
+      "downloads": 2152,
+      "likes": 352,
       "lastModified": "2026-12-22T22:24:18.000Z",
       "planningGiB": {
         "int4": 179.55,
@@ -99,52 +117,16 @@
       }
     },
     {
-      "rank": 5,
-      "id": "sabicap/sabi-noema-1.5",
-      "name": "sabi-noema-1.5",
-      "author": "sabicap",
-      "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
-      "parameters": 27356728560,
-      "parameterBillions": 27.36,
-      "trendingScore": 154,
-      "downloads": 1918,
-      "likes": 356,
-      "lastModified": "2026-12-16T19:29:14.000Z",
-      "planningGiB": {
-        "int4": 15.29,
-        "int8": 30.57,
-        "bf16": 61.15
-      }
-    },
-    {
       "rank": 6,
-      "id": "nvidia/Qwen4-35B-A3B-NVFP4",
-      "name": "Qwen4-35B-A3B-NVFP4",
-      "author": "nvidia",
-      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
-      "parameters": 39858509681,
-      "parameterBillions": 39.86,
-      "trendingScore": 121,
-      "downloads": 13610,
-      "likes": 418,
-      "lastModified": "2026-12-17T18:49:20.000Z",
-      "planningGiB": {
-        "int4": 22.27,
-        "int8": 44.55,
-        "bf16": 89.09
-      }
-    },
-    {
-      "rank": 7,
       "id": "PrimeIntellect/INTELLECT-4",
       "name": "INTELLECT-4",
       "author": "PrimeIntellect",
       "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
       "parameters": 284334567511,
       "parameterBillions": 284.33,
-      "trendingScore": 121,
-      "downloads": 1636,
-      "likes": 213,
+      "trendingScore": 132,
+      "downloads": 2282,
+      "likes": 241,
       "lastModified": "2026-12-22T17:26:25.000Z",
       "planningGiB": {
         "int4": 158.88,
@@ -153,16 +135,16 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "meta-llama/Meta-Llama-3-8B-Instruct",
       "name": "Meta-Llama-3-8B-Instruct",
       "author": "meta-llama",
       "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
       "parameters": 8030261248,
       "parameterBillions": 8.03,
-      "trendingScore": 111,
-      "downloads": 509489,
-      "likes": 7920,
+      "trendingScore": 120,
+      "downloads": 510157,
+      "likes": 7996,
       "lastModified": "2025-06-18T23:49:51.000Z",
       "planningGiB": {
         "int4": 4.49,
@@ -171,16 +153,52 @@
       }
     },
     {
+      "rank": 8,
+      "id": "sabicap/sabi-noema-1.5",
+      "name": "sabi-noema-1.5",
+      "author": "sabicap",
+      "url": "https://huggingface.co/sabicap/sabi-noema-1.5",
+      "parameters": 27356728560,
+      "parameterBillions": 27.36,
+      "trendingScore": 120,
+      "downloads": 2245,
+      "likes": 389,
+      "lastModified": "2026-12-16T19:29:14.000Z",
+      "planningGiB": {
+        "int4": 15.29,
+        "int8": 30.57,
+        "bf16": 61.15
+      }
+    },
+    {
       "rank": 9,
+      "id": "nvidia/Qwen4-35B-A3B-NVFP4",
+      "name": "Qwen4-35B-A3B-NVFP4",
+      "author": "nvidia",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+      "parameters": 39858509681,
+      "parameterBillions": 39.86,
+      "trendingScore": 90,
+      "downloads": 15328,
+      "likes": 457,
+      "lastModified": "2026-12-17T18:49:20.000Z",
+      "planningGiB": {
+        "int4": 22.27,
+        "int8": 44.55,
+        "bf16": 89.09
+      }
+    },
+    {
+      "rank": 10,
       "id": "third-intelligence/edama-petit-0.1-31b-a3b",
       "name": "edama-petit-0.1-31b-a3b",
       "author": "third-intelligence",
       "url": "https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b",
       "parameters": 31224242496,
       "parameterBillions": 31.22,
-      "trendingScore": 80,
-      "downloads": 1305,
-      "likes": 144,
+      "trendingScore": 78,
+      "downloads": 1763,
+      "likes": 186,
       "lastModified": "2026-12-21T01:56:24.000Z",
       "planningGiB": {
         "int4": 17.45,
@@ -189,17 +207,17 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 11,
       "id": "Nanbeige/Nanbeige4.3-3B",
       "name": "Nanbeige4.3-3B",
       "author": "Nanbeige",
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "parameters": 4169800704,
       "parameterBillions": 4.17,
-      "trendingScore": 64,
-      "downloads": 24522,
-      "likes": 1823,
-      "lastModified": "2026-12-11T05:36:43.000Z",
+      "trendingScore": 51,
+      "downloads": 25571,
+      "likes": 1829,
+      "lastModified": "2026-12-23T14:50:25.000Z",
       "planningGiB": {
         "int4": 2.33,
         "int8": 4.66,
@@ -207,7 +225,7 @@
       }
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "ecogpt/humanizer-v195b-nvfp4",
       "name": "humanizer-v195b-nvfp4",
       "author": "ecogpt",
@@ -215,31 +233,13 @@
       "parameters": 79274520576,
       "parameterBillions": 79.27,
       "trendingScore": 50,
-      "downloads": 650,
+      "downloads": 813,
       "likes": 55,
-      "lastModified": "2026-12-23T03:03:51.000Z",
+      "lastModified": "2026-12-24T04:09:56.000Z",
       "planningGiB": {
         "int4": 44.3,
         "int8": 88.6,
         "bf16": 177.19
-      }
-    },
-    {
-      "rank": 12,
-      "id": "LiquidAI/LFM3-1.7B",
-      "name": "LFM3-1.7B",
-      "author": "LiquidAI",
-      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
-      "parameters": 1728801536,
-      "parameterBillions": 1.73,
-      "trendingScore": 48,
-      "downloads": 134285,
-      "likes": 1521,
-      "lastModified": "2026-12-18T01:25:46.000Z",
-      "planningGiB": {
-        "int4": 0.97,
-        "int8": 1.93,
-        "bf16": 3.86
       }
     }
   ]
