@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:28:06.919Z",
+  "generatedAt": "2026-12-26T08:26:08.566Z",
   "source": {
     "name": "Hugging Face Hub public models API",
     "url": "https://huggingface.co/models?pipeline_tag=text-generation&sort=trending",
@@ -28,38 +28,38 @@
   "models": [
     {
       "rank": 1,
-      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
-      "author": "nvidia",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "parameters": 31577937344,
-      "parameterBillions": 31.58,
-      "trendingScore": 767,
-      "downloads": 16410,
-      "likes": 1048,
-      "lastModified": "2026-12-23T22:19:24.000Z",
-      "planningGiB": {
-        "int4": 17.65,
-        "int8": 35.29,
-        "bf16": 70.58
-      }
-    },
-    {
-      "rank": 2,
       "id": "zai-org/GLM-5.4",
       "name": "GLM-5.4",
       "author": "zai-org",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "parameters": 753985860610,
       "parameterBillions": 753.99,
-      "trendingScore": 707,
-      "downloads": 4275,
-      "likes": 812,
+      "trendingScore": 767,
+      "downloads": 9103,
+      "likes": 880,
       "lastModified": "2026-12-23T15:32:13.000Z",
       "planningGiB": {
         "int4": 421.32,
         "int8": 842.64,
         "bf16": 1685.29
+      }
+    },
+    {
+      "rank": 2,
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+      "author": "nvidia",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "parameters": 31577937344,
+      "parameterBillions": 31.58,
+      "trendingScore": 702,
+      "downloads": 18818,
+      "likes": 1102,
+      "lastModified": "2026-12-23T22:19:24.000Z",
+      "planningGiB": {
+        "int4": 17.65,
+        "int8": 35.29,
+        "bf16": 70.58
       }
     },
     {
@@ -70,9 +70,9 @@
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
       "parameters": 20356438400,
       "parameterBillions": 20.36,
-      "trendingScore": 250,
-      "downloads": 3951,
-      "likes": 528,
+      "trendingScore": 144,
+      "downloads": 4526,
+      "likes": 534,
       "lastModified": "2026-12-21T14:37:39.000Z",
       "planningGiB": {
         "int4": 11.38,
@@ -82,20 +82,20 @@
     },
     {
       "rank": 4,
-      "id": "HuggingFaceSwarms/SmolSwarm-9B",
-      "name": "SmolSwarm-9B",
-      "author": "HuggingFaceSwarms",
-      "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
-      "parameters": 9409813744,
-      "parameterBillions": 9.41,
-      "trendingScore": 153,
-      "downloads": 2970,
-      "likes": 465,
-      "lastModified": "2026-12-17T16:01:29.000Z",
+      "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "name": "Meta-Llama-3-8B-Instruct",
+      "author": "meta-llama",
+      "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
+      "parameters": 8030261248,
+      "parameterBillions": 8.03,
+      "trendingScore": 130,
+      "downloads": 464649,
+      "likes": 8111,
+      "lastModified": "2025-06-18T23:49:51.000Z",
       "planningGiB": {
-        "int4": 5.26,
-        "int8": 10.52,
-        "bf16": 21.03
+        "int4": 4.49,
+        "int8": 8.97,
+        "bf16": 17.95
       }
     },
     {
@@ -106,9 +106,9 @@
       "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
       "parameters": 284334567511,
       "parameterBillions": 284.33,
-      "trendingScore": 141,
-      "downloads": 2913,
-      "likes": 275,
+      "trendingScore": 129,
+      "downloads": 3587,
+      "likes": 279,
       "lastModified": "2026-12-24T13:24:31.000Z",
       "planningGiB": {
         "int4": 158.88,
@@ -118,20 +118,20 @@
     },
     {
       "rank": 6,
-      "id": "meta-llama/Meta-Llama-3-8B-Instruct",
-      "name": "Meta-Llama-3-8B-Instruct",
-      "author": "meta-llama",
-      "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
-      "parameters": 8030261248,
-      "parameterBillions": 8.03,
-      "trendingScore": 132,
-      "downloads": 487722,
-      "likes": 8069,
-      "lastModified": "2025-06-18T23:49:51.000Z",
+      "id": "HuggingFaceSwarms/SmolSwarm-9B",
+      "name": "SmolSwarm-9B",
+      "author": "HuggingFaceSwarms",
+      "url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
+      "parameters": 9409813744,
+      "parameterBillions": 9.41,
+      "trendingScore": 94,
+      "downloads": 3380,
+      "likes": 468,
+      "lastModified": "2026-12-17T16:01:29.000Z",
       "planningGiB": {
-        "int4": 4.49,
-        "int8": 8.97,
-        "bf16": 17.95
+        "int4": 5.26,
+        "int8": 10.52,
+        "bf16": 21.03
       }
     },
     {
@@ -142,10 +142,10 @@
       "url": "https://huggingface.co/third-intelligence/edama-petit-0.1-31b-a3b",
       "parameters": 31224242496,
       "parameterBillions": 31.22,
-      "trendingScore": 81,
-      "downloads": 2178,
-      "likes": 232,
-      "lastModified": "2026-12-25T07:23:27.000Z",
+      "trendingScore": 87,
+      "downloads": 2593,
+      "likes": 238,
+      "lastModified": "2026-12-26T08:21:21.000Z",
       "planningGiB": {
         "int4": 17.45,
         "int8": 34.9,
@@ -154,56 +154,56 @@
     },
     {
       "rank": 8,
-      "id": "perplexity-ai/hydra-1-flash",
-      "name": "hydra-1-flash",
-      "author": "perplexity-ai",
-      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
-      "parameters": 321323031390,
-      "parameterBillions": 321.32,
-      "trendingScore": 74,
-      "downloads": 2553,
-      "likes": 386,
-      "lastModified": "2026-12-22T22:24:18.000Z",
-      "planningGiB": {
-        "int4": 179.55,
-        "int8": 359.11,
-        "bf16": 718.21
-      }
-    },
-    {
-      "rank": 9,
-      "id": "nvidia/Qwen4-35B-A3B-NVFP4",
-      "name": "Qwen4-35B-A3B-NVFP4",
-      "author": "nvidia",
-      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
-      "parameters": 39858509681,
-      "parameterBillions": 39.86,
-      "trendingScore": 60,
-      "downloads": 16865,
-      "likes": 492,
-      "lastModified": "2026-12-17T18:49:20.000Z",
-      "planningGiB": {
-        "int4": 22.27,
-        "int8": 44.55,
-        "bf16": 89.09
-      }
-    },
-    {
-      "rank": 10,
       "id": "OpenUncensored/GLM-5.4-Uncensored",
       "name": "GLM-5.4-Uncensored",
       "author": "OpenUncensored",
       "url": "https://huggingface.co/OpenUncensored/GLM-5.4-Uncensored",
       "parameters": 753985860610,
       "parameterBillions": 753.99,
-      "trendingScore": 53.199999999999996,
-      "downloads": 283,
-      "likes": 78,
-      "lastModified": "2026-12-23T16:56:40.000Z",
+      "trendingScore": 60.9,
+      "downloads": 667,
+      "likes": 92,
+      "lastModified": "2026-12-26T01:53:00.000Z",
       "planningGiB": {
         "int4": 421.32,
         "int8": 842.64,
         "bf16": 1685.29
+      }
+    },
+    {
+      "rank": 9,
+      "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "author": "nvidia",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "parameters": 3055869248,
+      "parameterBillions": 3.06,
+      "trendingScore": 55,
+      "downloads": 1814,
+      "likes": 56,
+      "lastModified": "2026-12-22T17:52:25.000Z",
+      "planningGiB": {
+        "int4": 1.71,
+        "int8": 3.42,
+        "bf16": 6.83
+      }
+    },
+    {
+      "rank": 10,
+      "id": "StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+      "name": "edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+      "author": "StudioYebisu-ship-it",
+      "url": "https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja",
+      "parameters": 31224242496,
+      "parameterBillions": 31.22,
+      "trendingScore": 55,
+      "downloads": 928,
+      "likes": 60,
+      "lastModified": "2026-12-24T15:03:57.000Z",
+      "planningGiB": {
+        "int4": 17.45,
+        "int8": 34.9,
+        "bf16": 69.79
       }
     },
     {
@@ -215,7 +215,7 @@
       "parameters": 79274520576,
       "parameterBillions": 79.27,
       "trendingScore": 51,
-      "downloads": 1006,
+      "downloads": 1171,
       "likes": 56,
       "lastModified": "2026-12-24T21:25:45.000Z",
       "planningGiB": {
@@ -226,20 +226,20 @@
     },
     {
       "rank": 12,
-      "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
-      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "id": "nvidia/Qwen4-35B-A3B-NVFP4",
+      "name": "Qwen4-35B-A3B-NVFP4",
       "author": "nvidia",
-      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
-      "parameters": 3055869248,
-      "parameterBillions": 3.06,
-      "trendingScore": 48,
-      "downloads": 951,
-      "likes": 49,
-      "lastModified": "2026-12-22T17:52:25.000Z",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+      "parameters": 39858509681,
+      "parameterBillions": 39.86,
+      "trendingScore": 46,
+      "downloads": 18297,
+      "likes": 494,
+      "lastModified": "2026-12-17T18:49:20.000Z",
       "planningGiB": {
-        "int4": 1.71,
-        "int8": 3.42,
-        "bf16": 6.83
+        "int4": 22.27,
+        "int8": 44.55,
+        "bf16": 89.09
       }
     }
   ]
