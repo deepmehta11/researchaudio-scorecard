@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:28:53.434Z",
+  "generatedAt": "2027-01-02T08:26:14.432Z",
   "source": {
     "name": "Hugging Face Hub public models API",
     "url": "https://huggingface.co/models?pipeline_tag=text-generation&sort=trending",
@@ -34,9 +34,9 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "parameters": 31577937344,
       "parameterBillions": 31.58,
-      "trendingScore": 219,
-      "downloads": 29808,
-      "likes": 1468,
+      "trendingScore": 187,
+      "downloads": 32667,
+      "likes": 1496,
       "lastModified": "2026-12-23T22:19:24.000Z",
       "planningGiB": {
         "int4": 17.65,
@@ -52,9 +52,9 @@
       "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
       "parameters": 8030261248,
       "parameterBillions": 8.03,
-      "trendingScore": 155,
-      "downloads": 379067,
-      "likes": 8625,
+      "trendingScore": 166,
+      "downloads": 385567,
+      "likes": 8713,
       "lastModified": "2025-06-18T23:49:51.000Z",
       "planningGiB": {
         "int4": 4.49,
@@ -70,10 +70,10 @@
       "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
       "parameters": 286106822656,
       "parameterBillions": 286.11,
-      "trendingScore": 80,
-      "downloads": 399,
-      "likes": 84,
-      "lastModified": "2026-12-31T10:30:32.000Z",
+      "trendingScore": 93,
+      "downloads": 841,
+      "likes": 131,
+      "lastModified": "2027-01-01T15:59:06.000Z",
       "planningGiB": {
         "int4": 159.87,
         "int8": 319.75,
@@ -82,33 +82,51 @@
     },
     {
       "rank": 4,
-      "id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-      "name": "DeepSeek-V4.1-Flash-1214-Uncensored",
-      "author": "OpenUncensored",
-      "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-      "parameters": 763205315794,
-      "parameterBillions": 763.21,
-      "trendingScore": 59.49999999999999,
-      "downloads": 13791,
-      "likes": 1212,
-      "lastModified": "2026-12-31T20:05:57.000Z",
+      "id": "arcee-ai/Neo-Flash-Base",
+      "name": "Neo-Flash-Base",
+      "author": "arcee-ai",
+      "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "parameters": 426064281027,
+      "parameterBillions": 426.06,
+      "trendingScore": 66,
+      "downloads": 0,
+      "likes": 66,
+      "lastModified": "2027-01-01T16:48:18.000Z",
       "planningGiB": {
-        "int4": 426.47,
-        "int8": 852.95,
-        "bf16": 1705.9
+        "int4": 238.08,
+        "int8": 476.16,
+        "bf16": 952.33
       }
     },
     {
       "rank": 5,
+      "id": "arcee-ai/Neo-Lite-Base",
+      "name": "Neo-Lite-Base",
+      "author": "arcee-ai",
+      "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+      "parameters": 206323722112,
+      "parameterBillions": 206.32,
+      "trendingScore": 64,
+      "downloads": 0,
+      "likes": 66,
+      "lastModified": "2027-01-01T16:48:13.000Z",
+      "planningGiB": {
+        "int4": 115.29,
+        "int8": 230.58,
+        "bf16": 461.17
+      }
+    },
+    {
+      "rank": 6,
       "id": "oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR",
       "name": "Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR",
       "author": "oracomputing",
       "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-1.9bpw-OR",
       "parameters": 1913998464,
       "parameterBillions": 1.91,
-      "trendingScore": 53,
-      "downloads": 585,
-      "likes": 54,
+      "trendingScore": 62,
+      "downloads": 3322,
+      "likes": 101,
       "lastModified": "2026-12-30T17:06:34.000Z",
       "planningGiB": {
         "int4": 1.07,
@@ -117,39 +135,21 @@
       }
     },
     {
-      "rank": 6,
-      "id": "openbmb/MiniCPM5-15B-A2.5B",
-      "name": "MiniCPM5-15B-A2.5B",
-      "author": "openbmb",
-      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-      "parameters": 15002556640,
-      "parameterBillions": 15,
-      "trendingScore": 39,
-      "downloads": 218511,
-      "likes": 1460,
-      "lastModified": "2026-12-14T08:52:29.000Z",
-      "planningGiB": {
-        "int4": 8.38,
-        "int8": 16.77,
-        "bf16": 33.53
-      }
-    },
-    {
       "rank": 7,
-      "id": "meta-llama/Llama-3.1-8B-Instruct",
-      "name": "Llama-3.1-8B-Instruct",
-      "author": "meta-llama",
-      "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
-      "parameters": 8030261248,
-      "parameterBillions": 8.03,
-      "trendingScore": 37,
-      "downloads": 3191672,
-      "likes": 8607,
-      "lastModified": "2024-09-25T17:00:57.000Z",
+      "id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "name": "DeepSeek-V4.1-Flash-1214-Uncensored",
+      "author": "OpenUncensored",
+      "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "parameters": 763205315794,
+      "parameterBillions": 763.21,
+      "trendingScore": 54.599999999999994,
+      "downloads": 14173,
+      "likes": 1252,
+      "lastModified": "2026-12-31T20:05:57.000Z",
       "planningGiB": {
-        "int4": 4.49,
-        "int8": 8.97,
-        "bf16": 17.95
+        "int4": 426.47,
+        "int8": 852.95,
+        "bf16": 1705.9
       }
     },
     {
@@ -160,9 +160,9 @@
       "url": "https://huggingface.co/SimeronAI/Marlin-4B",
       "parameters": 4205751296,
       "parameterBillions": 4.21,
-      "trendingScore": 36,
-      "downloads": 11173,
-      "likes": 36,
+      "trendingScore": 44,
+      "downloads": 16851,
+      "likes": 45,
       "lastModified": "2026-12-31T11:56:47.000Z",
       "planningGiB": {
         "int4": 2.35,
@@ -172,15 +172,51 @@
     },
     {
       "rank": 9,
+      "id": "openbmb/MiniCPM5-15B-A2.5B",
+      "name": "MiniCPM5-15B-A2.5B",
+      "author": "openbmb",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "parameters": 15002556640,
+      "parameterBillions": 15,
+      "trendingScore": 38,
+      "downloads": 230111,
+      "likes": 1464,
+      "lastModified": "2026-12-14T08:52:29.000Z",
+      "planningGiB": {
+        "int4": 8.38,
+        "int8": 16.77,
+        "bf16": 33.53
+      }
+    },
+    {
+      "rank": 10,
+      "id": "meta-llama/Llama-3.1-8B-Instruct",
+      "name": "Llama-3.1-8B-Instruct",
+      "author": "meta-llama",
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+      "parameters": 8030261248,
+      "parameterBillions": 8.03,
+      "trendingScore": 37,
+      "downloads": 3099333,
+      "likes": 8616,
+      "lastModified": "2024-09-25T17:00:57.000Z",
+      "planningGiB": {
+        "int4": 4.49,
+        "int8": 8.97,
+        "bf16": 17.95
+      }
+    },
+    {
+      "rank": 11,
       "id": "LiquidAI/LFM3-1.7B",
       "name": "LFM3-1.7B",
       "author": "LiquidAI",
       "url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
       "parameters": 1728801536,
       "parameterBillions": 1.73,
-      "trendingScore": 33,
-      "downloads": 218220,
-      "likes": 1587,
+      "trendingScore": 35,
+      "downloads": 214231,
+      "likes": 1594,
       "lastModified": "2026-12-31T10:08:45.000Z",
       "planningGiB": {
         "int4": 0.97,
@@ -189,57 +225,21 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 12,
       "id": "Amazon-FMR/Ergo",
       "name": "Ergo",
       "author": "Amazon-FMR",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "parameters": 1105550933760,
       "parameterBillions": 1105.55,
-      "trendingScore": 31,
-      "downloads": 98520,
-      "likes": 3478,
+      "trendingScore": 29,
+      "downloads": 92672,
+      "likes": 3486,
       "lastModified": "2026-12-04T03:30:35.000Z",
       "planningGiB": {
         "int4": 617.77,
         "int8": 1235.55,
         "bf16": 2471.1
-      }
-    },
-    {
-      "rank": 11,
-      "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
-      "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
-      "author": "nvidia",
-      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
-      "parameters": 3055869248,
-      "parameterBillions": 3.06,
-      "trendingScore": 31,
-      "downloads": 5519,
-      "likes": 203,
-      "lastModified": "2026-12-31T06:03:37.000Z",
-      "planningGiB": {
-        "int4": 1.71,
-        "int8": 3.42,
-        "bf16": 6.83
-      }
-    },
-    {
-      "rank": 12,
-      "id": "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
-      "name": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
-      "author": "tencent",
-      "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
-      "parameters": 14387381739,
-      "parameterBillions": 14.39,
-      "trendingScore": 29,
-      "downloads": 3139,
-      "likes": 32,
-      "lastModified": "2026-12-29T06:37:07.000Z",
-      "planningGiB": {
-        "int4": 8.04,
-        "int8": 16.08,
-        "bf16": 32.16
       }
     }
   ]
